@@ -1,6 +1,6 @@
 import { View, Text, Button } from 'react-native';
 
-import InputPersonalizado from '../components/inputPersonalizado';
+import InputPersonalizado from '../components/InputPersonalizado';
 
 function TelaLogin({ navigation }) {
     return (
@@ -8,7 +8,7 @@ function TelaLogin({ navigation }) {
             <Text>Tela de Login</Text>
 
             <InputPersonalizado 
-                
+                legenda="Email"
                 textoTemporario="Digite seu email"
                 valor=""
                 aoAlterarValor={() => {}}
